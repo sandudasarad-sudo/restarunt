@@ -1,0 +1,183 @@
+      <!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        h3
+        {
+            color: rgb(0, 0, 0);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body{
+            background-image: url("https://static.vecteezy.com/system/resources/thumbnails/027/865/586/small/set-of-restaurant-doodles-food-and-drinks-on-black-background-vector.jpg");
+            background-repeat: no-repeat;
+        background-position: center;
+        background-size:cover;
+     }
+      .tablebook{
+        margin: 0%;
+        width: 100%;
+        display: flex;
+        text-align: center;
+
+     }
+     .mem2,.mem3,.mem4{
+         margin: 10px;
+        border-radius: 10px;
+        border:2px solid #fcfafa;
+        background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb7kHtDa4ekLjb7KJbs8fXuxaTDHLTjSLwHw&s");
+        background-size: 189px 93px;
+        padding:3px;
+        width: 5cm;
+       
+     }
+     
+     .ta{
+        width: 100%;
+        font-size: 25px;
+        margin-bottom: 5px;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        color: #efe9e9;
+     }
+     .name{
+        display: flex;
+     }
+     .name h5{
+        color: #efe9e9;
+        font-size: 30px;
+        font-family: sans-serif;
+        width: 5cm;
+
+     }
+     .name p{
+        color: #fbf9f9;
+        font-size: 25px;
+        font-family: sans-serif;
+        margin-left: 0px;
+        color: #fefefe;
+
+     }
+
+         .button:hover
+     {
+         background-color: rgb(0, 0, 0);
+        color: rgb(255, 255, 255);
+
+     }
+    
+
+     
+          
+        </style>
+    <title>restraunt orders on online</title>
+</head>
+<body>
+ <script>
+
+          function tablebooking()
+            {
+                const z=document.getElementById("table123").value;
+                if(z=="1"){
+                    document.getElementById("2_1").textContent="booked"
+                } 
+                if(z=="2"){
+                    document.getElementById("2_2").textContent="booked"
+                }
+                 if(z=="3"){
+                    document.getElementById("2_3").textContent="booked"
+                }
+                 if(z=="4"){
+                    document.getElementById("3_1").textContent="booked"
+                }
+                 if(z=="5"){
+                    document.getElementById("3_2").textContent="booked"
+                }
+                 if(z=="6"){
+                    document.getElementById("3_3").textContent="booked"
+                }
+                 if(z=="7"){
+                    document.getElementById("4_1").textContent="booked"
+                }
+                 if(z=="8"){
+                    document.getElementById("4_2").textContent="booked"
+                }
+                 if(z=="9"){
+                    document.getElementById("4_3").textContent="booked"
+                }
+            }
+           </script>
+           <div>
+            <h2 class="ta">couples table</h2>
+               <div class="tablebook">
+                
+                <div class="mem2">
+                    <h3> table1</h3>
+                    <p id="2_1">available</p>
+                </div>
+                <div class="mem2">
+                    <h3> table2</h3>
+                    <p id="2_2">available</p>
+                </div>
+                <div class="mem2">
+                    <h3> table3</h3>
+                    <p id="2_3">available</p>
+                </div></div>
+                 <h2 class="ta">triple chair table</h2>
+                <div class="tablebook">
+                   
+                <div class="mem3">
+                    <h3> table4</h3>
+                    <p id="3_1">available</p>
+                </div>
+                <div class="mem3">
+                    <h3> table5</h3>
+                    <p id="3_2">available</p>
+                </div>
+                <div class="mem3">
+                    <h3> table6</h3>
+                    <p id="3_3">available</p>
+                </div></div>
+                <h2 class="ta">family tables</h2>
+                <div class="tablebook">
+                <div class="mem4">
+                    <h3> table7</h3>
+                    <p id="4_1">available</p>
+                </div>
+                <div class="mem4">
+                    <h3> table8</h3>
+                    <p id="4_2">available</p>
+                </div>
+                <div class="mem4">
+                    <h3> table9</h3>
+                    <p id="4_3">available</p>
+                </div>
+            </div>
+           </div>
+
+        <h2 style="font-size: 29px;color:rgb(255, 252, 252);">book tables here</h2>
+       <table>
+    <tr>
+        <td>
+            <input type="text" id="table123"  placeholder="Enter table no for booking" style="padding: 5px; border-radius: 8px;">
+        </td>
+        <td>
+            <input type="button" value="Submit"
+            style="width: 75px; padding: 5px; border-radius: 5px;"
+            onclick="tablebooking()">
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            <button onclick="window.history.back()" class="button" style="padding: 10px;border-radius: 5px; width: 2.5cm;font-size: 15px;">home</button>
+        </td>
+    </tr>
+</table>
+            
+             
+         
+                    
+           
+    <footer>
+    </footer>
+</body>
+</html>
